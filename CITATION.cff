@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+type: dataset
+title: "NikonZ-AF-Data"
+message: "Please credit the dataset and identify the table used. Consult its guide for upstream source credits."
+authors:
+  - name: "cssn12333"
+date-released: "2026-12-13"
+url: "https://github.com/cssn12333/NikonZ-AF-Data"
+license: "CC-BY-4.0"

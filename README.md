@@ -1,5 +1,7 @@
 # Nikon Z AF Data · 尼康 Z 自动对焦衍生数据
 
+**原创数据与文档 · [CC BY 4.0](LICENSE)**　·　[引用信息](CITATION.cff)　·　[署名示例与来源](#许可与署名)
+
 **相机记录了合焦，能说明曝光时眼睛清楚吗？** 这批数据从三个角度检查这个问题。连拍复算比较机身记录与框内锐度，光学和追焦模型估计目标移动的影响，元数据测试检查看图软件能否读对焦点框。三类结果分别标明依据和局限。
 
 [浏览 46 张数据表](TABLES.md) · [下载全部 CSV 和说明](https://github.com/cssn12333/NikonZ-AF-Data/archive/refs/heads/main.zip) · [机器可读目录](catalog.csv) · [校验清单](SHA256SUMS.txt)
@@ -35,4 +37,15 @@ Z8 公开实验有 34 趟连拍、1,651 帧。只有 4 趟同时出现 `FocusRes
 - **46 张 CSV，共 1,862 行**，不计表头。不同表会复用相同样本，行数不表示独立拍摄次数。模型的命中判据只适用于表中指定的参数和场景。
 - 数据按 UTF-8 编码，使用英文逗号分隔，空值表示缺测或不适用。建议把版本号、画幅比例和类别列按文本导入。`_pct` 表示百分比，`_pp` 表示百分点。文件行列数、说明页和 SHA-256 见[目录](catalog.csv)。
 - 这里只收录派生统计、模型输出和合成测试数值，以及解释和校验它们所需的文档。未附原片、逐张拍摄记录、个人轨迹、固件、源代码或第三方原表。
-- 这是独立研究。引用时请注明本仓库的提交号、使用的表名和说明页所列的上游来源。仓库暂未指定统一再分发许可，第三方材料的许可和署名信息见各说明页。
+
+## 许可与署名
+
+© 2026 cssn12333。本仓库中原创的研究说明、表格编排、模型输出及数据汇编，在维护者有权许可的范围内采用 [Creative Commons 署名 4.0 国际许可协议](https://creativecommons.org/licenses/by/4.0/)（[全文](LICENSE)）。可以复制、改编、再发布及商用。对外分享受许可保护的内容时，请保留适用的署名与许可信息，链接到来源和许可，标明所作修改并保留已有的变更说明。无需另行申请，也无需公开自己的源代码。公共领域材料、单纯事实及法律已允许的使用不因这份声明增加限制。
+
+**署名示例**（节选并重绘时）
+
+> © 2026 cssn12333，取自 [NikonZ-AF-Data 的配对统计](https://github.com/cssn12333/NikonZ-AF-Data/blob/main/data/z8/matched.csv)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。已节选行并重绘。原始观测来自 [Tony-Liu217 的 Z8 公开实验](https://github.com/Tony-Liu217/Nikon-Z8-Expeed7-AF-Research-and-Optimization/tree/3e77842768520eded453d0a0907fa7e2c874fd68/data/4.24_official)。
+
+实际使用时换成相应表格、来源和修改说明。学术引用可补充具体提交号，方便复算。项目没有替上游授予原始表、照片、轨迹、代码或其他独立材料的使用权。上游署名和原始许可请按对应的 [Z8](Z8.md)、[Z5II](Z5II.md)、[运动与模型](MODELS.md)、[元数据与光学](METADATA.md) 说明核对。计算这些统计量的[原创程序](https://github.com/cssn12333/NikonZ-AF-Lab/blob/main/RIGHTS.md)采用 MIT。
+
+Original research text and dataset contributions are licensed under [CC BY 4.0](LICENSE) to the extent controlled by cssn12333. Third-party sources retain their own terms.
