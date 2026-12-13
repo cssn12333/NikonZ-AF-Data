@@ -1,0 +1,8 @@
+body,layout,files,boxes,median_center_error_px,max_center_error_px
+Z50_2,native,3,3,0,0
+Z50_2,square,3,3,2.67,2.67
+Z50_2,wide,3,3,1.42,1.42
+Z5_2,DX,3,66,0,0
+Z5_2,native,3,64,0,0
+Z5_2,square,3,102,173.33,346.67
+Z5_2,wide,2,55,89.66,134.49

@@ -1,0 +1,5 @@
+cohort,decoder,files,remainder,tiles,strict,ties,higher,strict_pct,files_passed
+archive,rawpy,3,9,5263,4691,0,572,89.131674,3
+archive,dnglab,3,9,5263,4687,0,576,89.055672,3
+reviews,rawpy,4,9,8171,6459,10,1702,79.047852,3
+reviews,dnglab,4,9,8131,6451,6,1674,79.338335,3

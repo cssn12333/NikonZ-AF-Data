@@ -1,0 +1,9 @@
+distance,step,n,ge2,bursts,ge2_pct
+all,total,709,55,25,7.757405
+all,zero,270,1,25,0.37037
+all,1_to_9,283,1,25,0.353357
+all,10_plus,156,53,24,33.974359
+unchanged_dist,total,699,55,25,7.868383
+unchanged_dist,zero,269,1,25,0.371747
+unchanged_dist,1_to_9,278,1,25,0.359712
+unchanged_dist,10_plus,152,53,24,34.868421

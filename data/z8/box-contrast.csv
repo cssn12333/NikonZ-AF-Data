@@ -1,0 +1,5 @@
+subset,still,still_ge2,moved,moved_ge2,comparable_bursts,higher,tied,lower,equal_burst_pp,loo_min_pp,loo_max_pp
+same_box,270,1,439,54,25,17,8,0,11.3934,10.0162,11.8681
+same_even,121,1,228,27,24,13,10,1,9.8958,8.5869,11.0507
+same_odd,149,0,211,27,24,13,11,0,12.2885,10.6489,12.8228
+changed_box,150,8,403,89,24,16,4,4,10.9459,9.4151,14.0305

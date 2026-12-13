@@ -1,0 +1,8 @@
+subset,bursts,pairs,zero_rows,one_rows,higher_one,ties,later_one,higher_one_pct,higher_one_equal_burst_pct,later_one_pct,later_one_equal_burst_pct
+exposure,4,977,40,125,868,0,881,88.843398,85.413843,90.174002,87.096774
+box,4,795,39,65,790,0,791,99.371069,74.929972,99.496855,75.0
+distance,4,389,22,65,384,0,385,98.714653,74.829932,98.971722,75.0
+near,3,36,3,36,34,0,35,94.444444,65.079365,97.222222,66.666667
+equal,0,0,0,0,0,0,0,,,,
+allow_box_change,1,2,2,2,2,0,2,100.0,100.0,100.0,100.0
+adjacent,4,4,4,4,2,0,3,50.0,50.0,75.0,75.0

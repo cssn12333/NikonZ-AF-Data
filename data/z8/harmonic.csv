@@ -1,0 +1,5 @@
+method,n,peak_in_band,median_band_r2,max_band_r2
+recorded,23,0,0.05686,0.13161
+uniform,23,0,0.06013,0.10435
+winsor,23,0,0.05089,0.11555
+box_adjusted,23,0,0.12681,0.37124
