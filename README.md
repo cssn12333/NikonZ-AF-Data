@@ -4,6 +4,8 @@
 
 [浏览 46 张数据表](TABLES.md) · [下载全部 CSV 和说明](https://github.com/cssn12333/NikonZ-AF-Data/archive/refs/heads/main.zip) · [机器可读目录](catalog.csv) · [校验清单](SHA256SUMS.txt)
 
+[离线重建全部 46 张表](https://github.com/cssn12333/NikonZ-AF-Lab/tree/main/research/data-build) · [独立复算和外部输入](https://github.com/cssn12333/NikonZ-AF-Lab/tree/main/research) · [11 份 Z5II 样片与对焦点叠加页](https://github.com/cssn12333/NikonZ-AF-Samples)
+
 ## 先看一个容易误读的结果
 
 Z8 公开实验有 34 趟连拍、1,651 帧。只有 4 趟同时出现 `FocusResult=0` 和 `1`。在同一趟中挑一张 0 和一张 1，要求对焦框、曝光和距离码相同，得到 **389 对**，实际只用了 **87 张照片**。
